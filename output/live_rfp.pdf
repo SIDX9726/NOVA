@@ -1,0 +1,538 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N8M9ND2T5J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-N8M9ND2T5J');
+    </script>
+
+    <meta charset="utf-8">
+    <title>Start Your Free Tender Access Now !!</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="google" content="nositelinkssearchbox" />
+    <meta name="google-site-verification" content="sPBGYMh-b5m7BgJ30NWFHLNItfVQFbu-uu0Enp5SV44" />
+    <link href='https://fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,400italic,500,500italic,700,700italic,900,900italic|Roboto+Condensed:400,300,300italic,400italic,700,700italic' rel='stylesheet' type='text/css' defer>
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,700italic,800,800italic' rel='stylesheet' type='text/css' defer>
+    <link href="/Content/css/bootstrap.css?v=4" rel="stylesheet" type="text/css" onload="if(media!='all')media='all'" />
+    <link href="/Content/css/font-awesome.css" rel="stylesheet" type="text/css" onload="if(media!='all')media='all'" />
+    <link href="/Content/img/favicon.ico" type="image/ico" rel="shortcut icon" />
+    <link href="/Content/Css/toastr.min.css" rel="stylesheet" onload="if(media!='all')media='all'" />
+    <link href="/Content/Css/daterangepicker.css" rel="stylesheet" onload="if(media!='all')media='all'" />
+    <link href="/Content/css/main.css?v=4" rel="stylesheet" type="text/css" runat="server" onload="if(media!='all')media='all'" />
+
+    <link href="/Content/Css/reset-min.css" rel="stylesheet"/>
+<link href="/Content/Css/typeahead.css" rel="stylesheet"/>
+
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.3/css/select2.min.css" rel="stylesheet" />
+    <link href="/Content/Css/sumoselect.css" rel="stylesheet" onload="if(media!='all')media='all'" />
+    <link href="/Content/Css/owl.carousel.css" rel="stylesheet" />
+    <link href="/Content/Css/owl.theme.default.css" rel="stylesheet" />
+
+    
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@tenderindia" />
+    <meta name="twitter:creator" content="@tenderindia" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+</head>
+<body class="mainPage innerPage">
+    
+
+
+
+
+<header class="homeHeader">
+    <div class="m-mob-ph-div hidden-lg hidden-md">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <p id="dmNo"><i class="fa fa-phone-square mr-10"></i><a href="tel:+917778048217">+91-777 804 8217</a></p>
+                    <p id="rmNo1" style="display: none">
+                        <a target="_blank" href="https://wa.me/+91-7486000118"><i class="fa fa-whatsapp mr-5"></i>+91-74860 00118</a> |
+                        <a target="_blank" href="/cdn-cgi/l/email-protection#4e263c0e3a2b202a2b3c2a2b3a2f2722602d2123"><i class="fa-envelope-o fa mr-5"></i><span class="__cf_email__" data-cfemail="96fee4d6e2f3f8f2f3e4f2f3e2f7fffab8f5f9fb">[email&#160;protected]</span></a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="nav-menu">
+            <div class="dropdown">
+                <a href="#" class="dropdown-toggle" data-toggle="dropdown" data-hover="dropdown" data-delay="1000" data-close-others="false">
+                    <i class="fa fa-bars"></i>
+                    <span></span>
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a href="/Indian-Tenders" title="Indian Tender" class="selected"><i class="fa fa-file-text-o"></i>Indian Tenders</a></li>
+                    <li><a href="/Tender-Results" title="Tender Results"><i class="fa fa-file-text-o"></i>Tender Results</a></li>
+                    <li><a href="/Tenders-By-Category" id="TenderByCategory" title="Tender By Category"><i class="fa fa-list"></i>Tender By Category</a></li>
+                    <li><a href="/Account/LogOn" title="Login"><i class="fa fa-user"></i>Login</a></li>
+                    <li><a href="/Account/RegisterEmailAlert" title="Request for Sample Tenders"><i class="fa fa-file-text-o"></i>Request for Sample Tenders</a></li>
+                    <li><a href="/Tender/AdvancedSearch" title="Advance Search"><i class="fa fa-search"></i>Advance Search</a></li>
+                    <li><a href="/paynow" title="Pay Now"><i class="fa-brands fa-paypal"></i> Pay Now </a> </li>
+                    <li><a href="https://www.tenderdetail.com/competitive-bid-analysis-sample" title="Competitive Bid Analysis"><i class="fa fa-users"></i>Competitive Bid Analysis</a> </li>
+                    <li><a href="/tender-bidding-consultancy-services" title="Tender Bidding Support"><i class="fa fa-user"></i>Tender Bidding Support</a> </li>
+                    <li><a href="/msme-loan-apply" title="MSME-Loan-Apply"><i class="fas fa-money-bill-wave"></i> &nbsp; MSME Loan Apply</a> </li>
+
+                </ul>
+            </div>
+        </div>
+        <p class="main-header-contact hidden-xs hidden-sm" id="SalesNo">Sales : +91-777 804 8217</p>
+        <p class="main-header-contact-hr hidden-xs hidden-sm" style="display: none" id="rmNo">
+            <a target="_blank" href="https://wa.me/+91-7486000118"><i class="fa fa-whatsapp mr-5"></i>: +91-74860 00118</a><br />
+            <a target="_blank" href="/cdn-cgi/l/email-protection#fc948ebc88999298998e9899889d9590d29f9391"><i class="fa-envelope-o fa mr-5"></i>: <span class="__cf_email__" data-cfemail="81e9f3c1f5e4efe5e4f3e5e4f5e0e8edafe2eeec">[email&#160;protected]</span></a>
+        </p>
+        <div class="row">
+            <div class="col-md-2 p-0">
+                <div class="main_logo">
+                    <a class="logo" href="/" onclick="setvalues()" itemprop="url">
+                        <img src="/Content/img/TenderDetail.png" alt="Tender Details" itemprop="logo" title="https://www.tenderdetail.com" class="logoDesk" width="230" height="45">
+                        <img src="/Content/img/TenderDetail.png" class="logoM" alt="Tender Detail" itemprop="logo">
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-6-5 search-height">
+                <div class="main-header mt-15 mb-10">
+                    <div class="header-search" id="keywordSearch">
+                        <form action="/" method="get" id="homePageSearch">
+
+                            <span class="drop hidden-xs hidden-sm">
+                                <select class="dropdown category-dropdown" id="ddlServices" name="Domain">
+                                    <option value="IndianTenderPopulateSearch:Indian:0">Indian Tenders</option>
+                                    <option value="TenderResultPopulateSearch:Bid:1">Tender Results</option>
+                                </select>
+                            </span>
+
+                            <input type="hidden" value="IndianTenderPopulateSearch:Indian:0" name="Domain" />
+                            <label for="txtKeyword"></label>
+                            <input type="text" class="form-control typeahead" name="k" id="txtKeyword" placeholder="Enter keyword to search tenders..">
+                            <button aria-label="Search" name="_td1" type="submit" class="form-control" id="btnSearch" value="Search">
+                                <i class="fa-search fa ml-5"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div id="keywordAdvanceSearch" class="col-md-2 ml-0 pl-0 search-height hidden-xs hidden-sm">
+                <a href="/Tender/AdvancedSearch" class="btn adv-search" id="ahrefadvanceSearch"><i class="mr-5 fa-search fa"></i>Advance Search</a>
+            </div>
+            <ul class="pull-right header-login hidden-xs hidden-sm" id="HeaderRightSection">
+
+                <li class="login">
+                    <a href="/Account/LogOn">
+                        <div>
+                            <img src="/Content/img/login.png" alt="Login" width="25" height="20" />
+                            <span class="caption">Login</span>
+                        </div>
+                    </a>
+                </li>
+                <li class="login">
+                    <a href="/Account/RegisterEmailAlert">
+                        <div>
+                            <img src="/Content/img/subscrib.png" alt="Subscription" width="16" height="20" />
+                            <span class="caption">Get Sample Tenders</span>
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="header-menu hidden-xs hidden-sm" id="HeaderDiv">
+        <div class="container">
+            <ul class="pl-0 pr-0">
+                <li><a href="/Indian-Tenders" title="Indian Tender" class="main-menu-line">Indian Tenders</a></li>
+                <li><a href="/Tender-Results" title="Tender Results" class="main-menu-line">Tender Results</a></li>
+                <li><a href="/Tenders-By-Category" title="Tenders By Category" class="main-menu-line">Tenders By Category</a></li>
+                <li><a href="/paynow" class="main-menu-line" title="Pay Now">Pay Now</a></li>
+                <li><a href="/Contact-Us" title="Contact Us" class="main-menu-line">Contact Us</a></li>
+                <li><a href="https://www.tenderdetail.com/competitive-bid-analysis-sample" class="main-menu-line">Competitive Bid Analysis</a></li>
+                <li><a href="/tender-bidding-consultancy-services" class="main-menu-line" title="Tender Bidding Support">Tender Bidding Support</a></li>
+                <li class="pull-right"><a href="#" class="main-menu-line">Sales : +91-777 804 8217</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+    
+
+
+
+
+<!-- Google Code for Subscribe Conversion Conversion Page -->
+<div class="freeTrailPage">
+    <div class="container">
+        <div class="inner_head">
+            <h1>Start Your Free Tender Access Now !!</h1>
+        </div>
+    </div>
+
+    
+    <div class="page-block">
+        <div class="container">
+            <div class="row rowflex">
+                <div class="col-sm-8 sampleTender">
+                    <div class="form-group">
+                        <div class="subhead">
+                            <h3>Tell us about your <span style="color: #258dca">Product / Services.</span></h3>
+                            <h3>We will find tenders for you.</h3>
+                        </div>
+                        <h3 class="td-header-1">Benefits on association with TenderDetail.com:</h3>
+                        <ul>
+                            <li>
+                                <i class="fa fa-newspaper-o"></i>Just One click on the search www.TenderDetail.com & you will
+                                get all the information associated with your keyword publish or upload anywhere
+                                in India and Globally.
+                            </li>
+                            <li>
+                                <i class="fa fa-search"></i>We bring you a assemble Data from 900+ National & Regional Newspapers
+                                along with 2500+ website as well as other indigenous sources.<br />
+                                Product wise services, without any hassles of search you will get only tender of
+                                your relevance.
+                            </li>
+                            <li>
+                                <i class="fa fa-bell-o"></i>You get services on Daily SMS Alerts, Email Notification & Web
+                                Access.
+                            </li>
+                            <li>
+                                <i class="fa fa-globe"></i>Premium Members have facility to get a specialized service of
+                                receiving their entire tender data in Excel/XML format which can be used further.
+                            </li>
+                            <li>
+                                <i class="fa fa-gavel"></i>All our registered members will be able to map their tender data
+                                as per their product demand, state wise publications and many more. This way you
+                                can get detailed Tender Statistical & Analytics Information.
+                            </li>
+
+                        </ul>
+
+                    </div>
+                </div>
+                <div class="col-sm-4 pull-right ">
+                    <div class="col-md-12">
+                        
+
+
+<form id="FrmTenderEnquirySubscribeNow" name="FrmSubscribeNow">
+    <div class="m-inquiry" style="background-color: #337ab7;">
+        <span style="font-weight: bold">
+            Tell us about your Product / Services,<br />
+            We will Find Tenders for you
+        </span>
+    </div>
+    <div class="filter-wrap">
+        <div class="form-group">
+            <label>Company Name <span style="color: red">*</span> </label>
+            <input type="text" id="name" name="Name" placeholder="Your Name" class="form-control" />
+        </div>
+        <div class="form-group">
+            <label>Your Mobile / Phone <span style="color: red">*</span> </label>
+            <input type="text" id="MoblieNew" maxlength="10" name="Moblie" class="form-control" placeholder="Your Mobile / Phone" onkeypress="return isNumberKey(event)" />
+        </div>
+        <div class="form-group">
+            <label>Email <span style="color: red">*</span> </label>
+            <input type="text" id="Email" name="Email" class="form-control" placeholder="Email" />
+        </div>
+
+        <div class="form-group">
+            <label class="bold">
+                Enter Your Product / Services, <span class="error">*</span><br />
+                <br />(e.g.: Civil Work, House Keeping, Software Development, Office Furniture).
+            </label>
+            <select class="form-control" id="txtKeywordnew" multiple="multiple">
+            </select>
+            <input type="hidden" id="hdnProductSubscribeNow" name="Product" />
+        </div>
+
+        <input type="hidden" value="3542" name="StateID" />
+
+        <div class="form-group" style="display:none" id="divotp">
+            <label class="bold">
+                Enter OTP<span class="error">*</span>
+            </label>
+            <input type="text" placeholder="OTP" id="txtOTP" name="OTP" class="form-control" maxlength="6"
+                   onkeypress="return isNumberKey(event)" />
+        </div>
+
+
+        <div class="form-group text-center" text-center">
+            <input type="button" id="btnfreetraininquirysubscribenow" class="btn btn-primary" value="Submit">
+            <input type="hidden" value="1" name="ServiceTypeId" />
+            <input type="hidden" id="registerEmailAlertUrl" value="/Account/RegisterEmailAlertSubscribenow">
+            <input type="hidden" id="registerValidateUserUrl" value="/Account/ValidateUserSubscribeNow">
+            <input type="hidden" id="registerOtpverifySubscribeUrl" value="/Account/ValidateOTP">
+        </div>
+    </div>
+</form>
+
+
+
+                    </div>
+
+
+                    
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<div class="footer-wrapper">
+    <div class="container">
+        <div>
+            <div class="col-sm-4">
+                <a href="https://www.cnettechnologies.in/" target="_blank">
+                    <img src="https://www.tenderdetail.com/content/img/logo-footer.png" class="img-fluid mb-4" alt="Cnet Technologies" width="150" height="47">
+                </a>
+                <p class="c-footer-text" style="">We are a group of professionals specializing in custom software development, web development, mobile app development, IOT base solutions, web design, graphics &amp; Enterprise solutions provid.</p>
+                <ul class="mt-10">
+                    <li class="c-li"><a href="https://www.cnettechnologies.in/services/" target="_blank" class=" ms-1">Services</a></li>
+                    <li class="c-li"><a href="https://www.cnettechnologies.in/technology/" target="_blank" class=" ms-1">Technologies</a></li>
+                    <li class="c-li"><a href="https://www.cnettechnologies.in/portfolio-projects/" target="_blank" class=" ms-1">Portfolio</a></li>
+                    <li class="c-li"><a href="https://www.cnettechnologies.in/career/" target="_blank" class="ms-1">Career</a></li>
+                </ul>
+            </div>
+            <div class="col-sm-2">
+                <h3>
+                    About Us
+                </h3>
+
+                <ul>
+                    <li><a href="https://www.tenderdetail.com/Subscriptions-Benefits" title="Subscriptions & Benefits">Subscriptions & Benefits</a></li>
+                    <li><a href="https://www.tenderdetail.com/Feedback" title="Feedback">Feedback</a></li>
+                    <li><a href="https://www.tenderdetail.com/Complaints" title="Complaints">Complaints </a></li>
+                    <li><a href="https://www.tenderdetail.com/franchises">Franchisee</a></li>
+                    <li><a href="https://www.tenderdetail.com/Career">Careers With Us</a></li>
+                    <li><a href="https://www.tenderdetail.com/cancellation-refund">Cancellation & Refund</a></li>
+                    <li><a href="https://www.tenderdetail.com/Contact-Us" title="Contact Us">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="col-sm-2">
+                <h3>
+                    Services
+                </h3>
+                <ul>
+                    <li><a href="https://www.tenderdetail.com/Indian-Tenders" title="Indian Tenders">Indian Tenders</a><span class="sep"></span></li>
+                    <li><a href="https://www.tenderdetail.com/Global-Tenders" title="Global Tenders">Global Tenders</a><span class="sep"></span></li>
+                    <li><a href="https://www.tenderdetail.com/Projects" title="Project">Project</a><span class="sep"></span></li>
+                    <li><a href="https://www.tenderdetail.com/Tender-Results" title="TenderResult">Tender Result</a><span class="sep"></span></li>
+                    <li><a href="https://www.tenderdetail.com/digital-signature-certificate" title="Digital Certificate">Digital Certificate</a><span class="sep"></span></li>
+                    <li><a href='https://www.tenderdetail.com/competitive-bid-analysis' title="Site Map">Competitive Bid Analysis</a></li>
+                    <li><a href='https://www.tenderdetail.com/tender-information-services' title="Site Map">Tender Information Services</a></li>
+                    <li><a href='https://www.tenderdetail.com/tender-bidding-consultancy-services' title="Tender Bidding Support">Tender Bidding Support</a></li>
+                    <li><a href='https://www.tenderdetail.com/msme-loan-apply' title="MSME Loan Apply">MSME Loan Apply</a></li>
+                </ul>
+            </div>
+            <div class="col-sm-2">
+                <h3>
+                    Browse Tenders
+                </h3>
+                <ul>
+                    <li><a href='https://www.tenderdetail.com/StateTenders/List' title="State">State </a></li>
+                    <li><a href='https://www.tenderdetail.com/City-tenders' title="City">City </a></li>
+                    <li><a href='https://www.tenderdetail.com/Authority-tenders' title="Authority">Authority </a></li>
+                    <li><a href='https://www.tenderdetail.com/Tenders-By-Keywords' title="Tenders By Keywords">Tenders By Keywords </a></li>
+                    <li><a href='https://www.tenderdetail.com/Country-tenders' title="Country">Country </a></li>
+                    <li><a href='https://www.tenderdetail.com/blog' title="Site Map">Blog</a></li>
+                    <li><a href='https://www.tenderdetail.com/Sitemap' title="Site Map">Site Map</a></li>
+                </ul>
+            </div>
+
+            <div class="col-sm-2 ">
+            </div>
+
+            <div class="col-sm-2">
+                <h3>For Sales Inquiry</h3>
+                <ul>
+                    <li><span><i class="fa fa-phone"></i> 91-777 804 8217</span></li>
+                    <li><span><i class="fa fa-envelope"></i><a href="/cdn-cgi/l/email-protection#8bf8eae7eef8cbffeee5efeef9efeeffeae2e7a5e8e4e6"> <span class="__cf_email__" data-cfemail="4a392b262f390a3e2f242e2f382e2f3e2b232664292527">[email&#160;protected]</span></a></span></li>
+
+                </ul>
+                <div class=" footer-social">
+
+                    <h3>
+                        Connect With Us
+                    </h3>
+
+                    <span>
+                        <a itemprop="sameAs" href="https://www.facebook.com/tenderdetailindia" target="_blank" rel="no-follow" title="Facebook" class="facebook-link">
+                            <i class="fa-brands fa-facebook" style="font-size: 20px;" aria-hidden="true"></i>
+                        </a>
+
+                        <a itemprop="sameAs" href="https://www.linkedin.com/company/tenderdetail/" target="_blank" rel="no-follow" title="linked In" class="facebook-link">
+                            <i class="fa-brands fa-linkedin" style="font-size: 20px;" aria-hidden="true"></i>
+                        </a>
+
+
+                        <a itemprop="sameAs" href="https://x.com/tenderindia" target="_blank" rel="no-follow" title="Twitter">
+                            <i class="fa-brands fa-square-x-twitter custom-icon" style="font-size: 20px;" aria-hidden="true"></i>
+                        </a>
+
+
+                        <a itemprop="sameAs" href="https://www.youtube.com/@tender-detail" target="_blank" rel="no-follow" title="Youtube" class="youtube-link">
+                            <i class="fa-brands fa-youtube" style="font-size: 19px;" aria-hidden="true"></i>
+                        </a>
+                    </span>
+                </div>
+            </div>
+
+            <div class="clear">
+            </div>
+        </div>
+    </div>
+</div>
+<div class="copyrights">
+    <div class="container">
+        <p>
+            Copyright &copy; 2026 · All Rights Reserved.
+            <a href="/TermsOfUsage" target="_blank">Terms of Usage</a> |
+            <a href="/PrivacyPolicy" target="_blank">Privacy Policy</a>
+        </p>
+        <p>
+            For Tender Information Services Visit :
+            <a href="https://www.tenderdetail.com">TenderDetail</a>
+        </p>
+        <div class="clear">
+        </div>
+    </div>
+</div>
+
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/js/jquery.js"></script>
+    <script src="/js/bootstrap.js"></script>
+    <script src="/js/moment.js"></script>
+    <script src="/Scripts/typeahead.bundle.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.3/js/select2.min.js"></script>
+    <script src="/js/daterangepicker.min.js"></script>
+    <script src="/js/Main.js?v=3"></script>
+    <script src="/js/toastr.min.js"></script>
+    <script src="/js/app.min.js"></script>
+    <script src="/Scripts/jquery.validate.min.js"></script>
+    <script src="/Scripts/jquery.sumoselect.min.js"></script>
+    <script src="/Scripts/owl.carousel.js"></script>
+    <script>
+
+
+
+        jQuery(document).ready(function () {
+            jQuery(".navBar").click(function () {
+                jQuery(".mMenu").toggleClass("menuIn");
+                jQuery("body").toggleClass("has-active-menu");
+            });
+
+        });
+        $(document).ready(function () {
+            toastr.options = {
+                timeOut: 0,
+                extendedTimeOut: 100,
+                tapToDismiss: true,
+                debug: false,
+                fadeOut: 10,
+                positionClass: "toast-top-center"
+            };
+
+            $("#back-top").hide(); var wHeight = $(window).height() / 2; var dHeight = $(document).height(); var diff = dHeight - wHeight
+
+            $(function () {
+                $(window).scroll(function () {
+                    if ($(this).scrollTop() > wHeight) { $('#back-top').fadeIn(); $('header').addClass('fixHeader') }
+                    if ($(this).scrollTop() < wHeight) { $('header').removeClass('fixHeader'); $('#back-top').fadeOut() }
+                }); $('#back-top').click(function () { $('body,html').animate({ scrollTop: 0 }, 800); return !1 }); $('.downarrow').click(function () { $('body,html').animate({ scrollTop: (wHeight * 2) - 50 }, 800); return !1 })
+            });
+
+            $(function () {
+                $('body').addClass('mainPage');
+            });
+        });
+    </script>
+
+</body>
+</html>
+
+
+    <!-- Event snippet for Website Conversions conversion page In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+    <script>function gtag_report_conversion(url) { var callback = function () { if (typeof (url) != 'undefined') { window.location = url; } }; gtag('event', 'conversion', { 'send_to': 'AW-999208874/5h-xCMbznGYQqu-63AM', 'event_callback': callback }); return false; }</script>
+
+    <meta name="description" content="Get all latest and updated information regarding Indian and Globe tenders via email alert service of Tender Detail" />
+    <meta name="keywords" content="Sample Tenders, Free Tenders, Tender Email Alerts" />
+    <link rel="canonical" href="https://www.tenderdetail.com/Account/RegisterEmailAlert" />
+
+    <script src="/js/jquery.blockUI.min.js"></script>
+    <script type="text/javascript" language="javascript">
+
+        $(document).ready(function () {
+
+            $(document).on("cut copy paste", "#MoblieNew", function (e) {
+                e.preventDefault();
+            });
+
+            $("#keywordSearch").css("display", "none");
+            $("#keywordAdvanceSearch").css("display", "none");
+            $("#requestforfreetrial").css("display", "none");
+
+
+            $("div .col-md-6-5").removeClass("col-md-6-5 search-height");
+            $("div .col-md-6-5").addClass("col-md-6-5");
+
+            $.get('/Fill/GetStateDrpList', function (data) {
+                if ($('#drpStateID').val() == null) { $('#drpStateID').select2({ placeholder: "Select a State", allowClear: !0, data: data, maximumSelectionLength: 5 }, null).select2("val", []) }
+                else { $('#drpStateID').select2({ placeholder: "Select a State", allowClear: !0, data: data, maximumSelectionLength: 5 }, null) }
+            });
+
+
+            $("#drpStateID").change(function () {
+                $("#drpStateID option:selected").each(function () {
+                    $("#hdnStateName").val($(this).text());
+                });
+            });
+
+
+           
+
+        });
+
+        //$('#txtKeywordnew').change(function () {
+        //    $('#hdnKeyword').val($('#txtKeywordnew').val());
+        //    $('#hdnProduct').val($('#hdnKeyword').val());
+        //});
+
+
+        function PayNow(obj) {
+            sessionStorage.setItem("amount", obj);
+            Value = sessionStorage.getItem("amount");
+            $.ajax({
+                type: "POST",
+                url: "/Home/CheckOut",
+                    data: { Amount: obj },
+                    success: function (data) {
+                        if (data.Result == "1") {
+                            window.location.href = "/Payment";
+                        }
+                    }
+                });
+            }
+
+    </script>
+
+
+
+
+
+
+

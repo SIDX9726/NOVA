@@ -1,0 +1,15 @@
+﻿# Node dependencies
+node_modules/
+.next/
+dist/
+
+# Python dependencies
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
